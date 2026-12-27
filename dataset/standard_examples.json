@@ -1,0 +1,23 @@
+[
+  {
+    "key": "no_bot",
+    "title": "۱ — بدون بافت ربات",
+    "source": "samples/chat_sms_no_bot.txt",
+    "expect": "مبهم",
+    "why": "کاربر موضوع ربات/AI را مطرح نکرده؛ انتظار: bot پایین → مبهم"
+  },
+  {
+    "key": "bot_negative",
+    "title": "۲ — بات + نظر منفی",
+    "source": "samples/chat_ai_escalation.txt",
+    "expect": "bot + negative",
+    "why": "کاربر می‌خواهد به انسان وصل شود؛ انتظار: bot بالا، negative غالب"
+  },
+  {
+    "key": "bot_positive",
+    "title": "۳ — بات + نظر مثبت",
+    "source": "samples/chat_goftino_positive.txt",
+    "expect": "bot + positive",
+    "why": "انسان را رد می‌کند و به ربات ادامه می‌دهد + تعریف پایانی"
+  }
+]
