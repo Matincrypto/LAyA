@@ -77,7 +77,7 @@ flowchart TD
 ## ساختار پروژه
 
 ```text
-laya-test/
+LAyA/
 ├── app.py                 # رابط Gradio
 ├── analyze_chat.py        # ورودی ترمینال / فایل
 ├── laya_chat.py           # پارسر، state، سؤالات Laya، امتیازدهی
@@ -105,14 +105,12 @@ laya-test/
 ## نصب
 
 ```powershell
-git clone https://github.com/Matincrypto/laya-test-wallex.git
-cd laya-test-wallex
+git clone https://github.com/Matincrypto/LAyA.git
+cd LAyA
 
 python -m venv .venv
 .\.venv\Scripts\pip.exe install -r requirements.txt
 ```
-
-> اگر نام ریپازیتوری روی GitHub را عوض کردید، همان URL کلون را در `git clone` بگذارید.
 
 ---
 
